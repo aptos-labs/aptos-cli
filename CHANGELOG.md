@@ -2,6 +2,17 @@
 
 All notable changes to `@aptos-labs/aptos-cli` npm package will be documented in this file.
 
+## [3.0.2] - 2026-12-09
+
+### Fixed
+
+- **Windows CLI zip extraction**: Extract downloaded Windows archives with `tar.exe` via `execFileSync` instead of PowerShell `Expand-Archive`, and fail loudly if the extracted binary is missing ([#49](https://github.com/aptos-labs/aptos-cli/pull/49)).
+
+### Changed
+
+- **Dependencies & tooling**: Updated `commander` (`^15.1.0`), `@biomejs/biome` (`^2.6.8`), `@types/node` (`^26.6.6`), `vitest` (`^5.1.1`), and `pnpm` (`12.23.0`), and migrated overrides to `pnpm-workspace.yaml` ([#43](https://github.com/aptos-labs/aptos-cli/pull/43), [#48](https://github.com/aptos-labs/aptos-cli/pull/48)).
+- **CI/CD publishing**: Standardized npm publishing in `.github/workflows/publish.yml` with OIDC trusted publishing (`environment: npm-publish`) and pnpm Staged Publishing ([#42](https://github.com/aptos-labs/aptos-cli/pull/42), [#50](https://github.com/aptos-labs/aptos-cli/pull/50), [#51](https://github.com/aptos-labs/aptos-cli/pull/51), [#52](https://github.com/aptos-labs/aptos-cli/pull/52)).
+
 ## [3.0.1] - 2026-10-16
 
 ### Changed
